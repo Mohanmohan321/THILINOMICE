@@ -242,7 +242,7 @@ function exportCSV(submissions) {
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
-  a.download = `thilinomice_${Date.now()}.csv`;
+  a.download = `thalinomics_${Date.now()}.csv`;
   a.click();
   URL.revokeObjectURL(url);
 }
@@ -374,7 +374,7 @@ export default function AdminDashboard({ onLogout }) {
         <div>
           <p style={{ fontSize: 9, fontWeight: 700, letterSpacing: '0.3em', textTransform: 'uppercase', color: '#1F51FF', marginBottom: 2 }}>Admin</p>
           <h1 style={{ fontFamily: 'Space Grotesk, sans-serif', fontSize: 18, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.02em', color: '#FAFAFA' }}>
-            THILINOMICE
+            THALINOMICS
           </h1>
         </div>
         <div style={{ display: 'flex', gap: 8 }}>

@@ -41,7 +41,7 @@ app.post('/submit', async (req, res) => {
 
     res.status(201).json({
       success: true,
-      message: 'Registration successful! Welcome to THILINOMICE.',
+      message: 'Registration successful! Welcome to THALINOMICS.',
       id: result.lastID,
     });
   } catch (err) {
@@ -90,7 +90,7 @@ app.delete('/data/:id', async (req, res) => {
 // ─── GET / ────────────────────────────────────────────────────────────────────
 app.get('/', (_req, res) => {
   res.json({
-    app: 'THILINOMICE Backend',
+    app: 'THALINOMICS Backend',
     status: 'running',
     endpoints: { submit: 'POST /submit', data: 'GET /data', health: 'GET /health' },
   });
@@ -98,13 +98,13 @@ app.get('/', (_req, res) => {
 
 // ─── GET /health + /healthz ───────────────────────────────────────────────────
 const healthHandler = (_req, res) =>
-  res.json({ status: 'ok', app: 'THILINOMICE', version: '2.0.0' });
+  res.json({ status: 'ok', app: 'THALINOMICS', version: '2.0.0' });
 app.get('/health', healthHandler);
 app.get('/healthz', healthHandler);
 
 // ─── Start ────────────────────────────────────────────────────────────────────
 app.listen(PORT, () => {
-  console.log(`\nTHILINOMICE backend running on port ${PORT}`);
+  console.log(`\nTHALINOMICS backend running on port ${PORT}`);
   console.log(`  POST /submit — save a registration`);
   console.log(`  GET  /data   — fetch all registrations`);
   console.log(`  GET  /health — health check\n`);

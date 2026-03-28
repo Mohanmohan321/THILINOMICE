@@ -275,7 +275,7 @@ export default function FlipCardSection({ cards, selectedCards, setSelectedCards
         style={{ padding: '20px 20px 0', borderBottom: '1px solid #27272A', paddingBottom: 16 }}
       >
         <p style={{ fontSize: 9, fontWeight: 700, letterSpacing: '0.3em', textTransform: 'uppercase', color: '#1F51FF', marginBottom: 4 }}>
-          THILINOMICE
+          THALINOMICS
         </p>
         <h2
           style={{

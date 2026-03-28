@@ -1,42 +1,14 @@
 import { motion } from 'framer-motion';
+import spiLogo from '../logo_spi.b64.js';
+import hlLogo from '../logo_hl.b64.js';
 
 const MARQUEE_ITEMS = [
-  'THILINOMICE', '·', 'LIVE EVENT', '·', 'SPI EDGE', '·',
+  'THALINOMICS', '·', 'LIVE EVENT', '·', 'SPI EDGE', '·',
   'SELECT 2 SESSIONS', '·', 'INTERACTIVE', '·', 'EXCLUSIVE', '·',
-  'THILINOMICE', '·', 'LIVE EVENT', '·', 'SPI EDGE', '·',
+  'THALINOMICS', '·', 'LIVE EVENT', '·', 'SPI EDGE', '·',
   'SELECT 2 SESSIONS', '·', 'INTERACTIVE', '·', 'EXCLUSIVE', '·',
 ];
 
-function LogoBox({ label }) {
-  return (
-    <div
-      className="flex flex-col items-center gap-1.5"
-    >
-      <div
-        style={{
-          width: 52, height: 52,
-          border: '2px solid #3F3F46',
-          display: 'flex', alignItems: 'center', justifyContent: 'center',
-        }}
-      >
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-          <rect x="2" y="2" width="20" height="20" stroke="#1F51FF" strokeWidth="1.5" fill="none" />
-          <path d="M6 12h12M12 6l6 6-6 6" stroke="#FAFAFA" strokeWidth="1.5" strokeLinecap="round" />
-        </svg>
-      </div>
-      <span
-        style={{
-          fontSize: 9, fontWeight: 700,
-          letterSpacing: '0.2em', textTransform: 'uppercase',
-          color: '#A1A1AA',
-          fontFamily: 'Space Grotesk, sans-serif',
-        }}
-      >
-        {label}
-      </span>
-    </div>
-  );
-}
 
 export default function HeroSection({ onStart }) {
   return (
@@ -53,22 +25,9 @@ export default function HeroSection({ onStart }) {
         className="flex items-center justify-between px-5 pt-6 pb-4"
         style={{ borderBottom: '1px solid #27272A' }}
       >
-        <LogoBox label="SPI" />
+        <img src={spiLogo} alt="SPI Edge" style={{ height: 48, width: 'auto', objectFit: 'contain' }} />
 
-        <div style={{
-          border: '1px solid #3F3F46',
-          padding: '4px 14px',
-        }}>
-          <span style={{
-            fontSize: 9, fontWeight: 700,
-            letterSpacing: '0.25em', textTransform: 'uppercase',
-            color: '#A1A1AA',
-          }}>
-            SPI EDGE
-          </span>
-        </div>
-
-        <LogoBox label="EDGE" />
+        <img src={hlLogo} alt="Human Library" style={{ height: 48, width: 'auto', objectFit: 'contain' }} />
       </motion.div>
 
       {/* ── Main title block ── */}
@@ -105,7 +64,7 @@ export default function HeroSection({ onStart }) {
             marginBottom: 16,
           }}
         >
-          THILI<br />NOMICE
+          THALI<br />NOMICS
         </motion.h1>
 
         {/* Yellow rule */}

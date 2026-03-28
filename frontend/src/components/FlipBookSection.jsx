@@ -115,7 +115,7 @@ const CoverPage = forwardRef((_props, ref) => (
           letterSpacing: '0.02em',
           textShadow: '0 0 40px rgba(212,175,55,0.3)',
         }}>
-          THILINOMICE
+          THALINOMICS
         </h1>
 
         {/* Gold divider */}
@@ -278,7 +278,7 @@ const SessionPage = forwardRef(({ page, pageIndex, isSelected, onToggle }, ref) 
                 textTransform: 'uppercase',
                 color: '#8a7a6a',
                 fontFamily: 'Bricolage Grotesque, sans-serif',
-              }}>THILINOMICE</p>
+              }}>THALINOMICS</p>
             </div>
           </div>
 
@@ -597,7 +597,7 @@ const CompletePage = forwardRef(({ selectedCount, onComplete }, ref) => (
           fontFamily: 'Bricolage Grotesque, sans-serif',
           margin: 0,
         }}>
-          SPI EDGE · THILINOMICE
+          SPI EDGE · THALINOMICS
         </p>
       </div>
 
@@ -636,12 +636,12 @@ export default function FlipBookSection({ selectedPages, setSelectedPages, pages
       .then((res) => { setPagesData(res.data); setLoading(false); })
       .catch(() => {
         setPagesData([
-          { id: 1, title: 'Keynote Address', content: 'Experience an inspiring talk from visionary leaders shaping tomorrow\'s world. A session that ignites passion and sets the tone for the entire THILINOMICE event.', synopsis: 'Opening keynote with industry leaders' },
+          { id: 1, title: 'Keynote Address', content: 'Experience an inspiring talk from visionary leaders shaping tomorrow\'s world. A session that ignites passion and sets the tone for the entire THALINOMICS event.', synopsis: 'Opening keynote with industry leaders' },
           { id: 2, title: 'Tech Workshop', content: 'Hands-on immersion into cutting-edge technologies. Participants gain practical skills through live demonstrations, interactive exercises, and real-world problem solving.', synopsis: 'Interactive technology workshop session' },
           { id: 3, title: 'Panel Discussion', content: 'Diverse voices. One stage. Industry experts and innovators come together to debate, discuss, and dissect the future of technology and innovation.', synopsis: 'Expert panel on innovation trends' },
           { id: 4, title: 'Networking Session', content: 'Where connections become collaborations. Engage with peers, mentors, and potential partners in a curated environment designed to spark meaningful relationships.', synopsis: 'Professional networking and collaboration' },
           { id: 5, title: 'Innovation Showcase', content: 'Witness the next wave of breakthroughs. Talented innovators present groundbreaking projects redefining possibilities across industries.', synopsis: 'Showcase of innovative projects' },
-          { id: 6, title: 'Award Ceremony', content: 'A grand celebration of excellence and achievement. Join us as we honor outstanding contributors who made an extraordinary impact at THILINOMICE.', synopsis: 'Closing awards and recognition ceremony' },
+          { id: 6, title: 'Award Ceremony', content: 'A grand celebration of excellence and achievement. Join us as we honor outstanding contributors who made an extraordinary impact at THALINOMICS.', synopsis: 'Closing awards and recognition ceremony' },
         ]);
         setLoading(false);
       });
@@ -728,7 +728,7 @@ export default function FlipBookSection({ selectedPages, setSelectedPages, pages
           margin: 0,
           letterSpacing: '0.02em',
         }}>
-          THILINOMICE
+          THALINOMICS
         </h2>
 
         {/* Selection tracker */}

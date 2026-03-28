@@ -73,7 +73,7 @@ export default function SuccessScreen({ selectedCards, cards }) {
           style={{ fontSize: 14, color: '#A1A1AA', lineHeight: 1.6, marginBottom: 28 }}
         >
           Registration complete. See you at{' '}
-          <strong style={{ color: '#FAFAFA', textTransform: 'uppercase' }}>THILINOMICE</strong>.
+          <strong style={{ color: '#FAFAFA', textTransform: 'uppercase' }}>THALINOMICS</strong>.
         </motion.p>
 
         {/* Selected sessions */}
@@ -139,7 +139,7 @@ export default function SuccessScreen({ selectedCards, cards }) {
           </div>
           <div style={{ textAlign: 'right' }}>
             <p style={{ fontSize: 8, fontWeight: 700, letterSpacing: '0.3em', textTransform: 'uppercase', color: '#3F3F46', marginBottom: 3 }}>Event</p>
-            <p style={{ fontFamily: 'Orbitron, sans-serif', fontSize: 16, fontWeight: 900, letterSpacing: '0.05em', color: '#1F51FF' }}>THILINOMICE</p>
+            <p style={{ fontFamily: 'Orbitron, sans-serif', fontSize: 16, fontWeight: 900, letterSpacing: '0.05em', color: '#1F51FF' }}>THALINOMICS</p>
           </div>
         </motion.div>
 

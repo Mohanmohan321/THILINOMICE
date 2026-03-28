@@ -1,3 +1,9 @@
+import card1Image from './img_card1.b64.js';
+import card2Image from './img_card2.b64.js';
+import card3Image from './img_card3.b64.js';
+import card4Image from './img_card4.b64.js';
+import card5Image from './img_card5.b64.js';
+
 export const STORAGE_KEYS = {
   cards: 'thilinomice_cards',
   submissions: 'thilinomice_submissions',
@@ -6,38 +12,38 @@ export const STORAGE_KEYS = {
 export const DEFAULT_CARDS = [
   {
     id: 1,
-    title: 'Session Alpha',
-    description: 'Explore the foundations of innovation and creative thinking.',
-    synopsis: 'A deep dive into the building blocks of creative thinking and modern innovation frameworks that drive breakthrough ideas.',
-    image: null,
+    title: 'THE HIRED HUNT',
+    description: 'Building Champion Teams without a permanent payroll',
+    synopsis: 'How to get extraordinary work done through freelancers you had to go find',
+    image: card1Image,
   },
   {
     id: 2,
-    title: 'Session Beta',
-    description: 'Master the art of strategic communication and influence.',
-    synopsis: 'Learn how to craft compelling narratives, deliver impactful presentations, and inspire action through the power of words.',
-    image: null,
+    title: 'The Last Prototype',
+    description: "From Broken Idea To Product People Can't Put Down",
+    synopsis: "The product that shipped wasn't the idea - it was what survived every bad version",
+    image: card2Image,
   },
   {
     id: 3,
-    title: 'Session Gamma',
-    description: 'Unlock the power of data-driven decisions and analytics.',
-    synopsis: 'Transform raw data into actionable insights using modern analytics tools and visualization techniques for smarter outcomes.',
-    image: null,
+    title: 'The Price of Rare',
+    description: 'Why Charging More Was The Most Honest Thing To Do',
+    synopsis: 'Value is not what you charge - it is what they would lose if you were gone',
+    image: card3Image,
   },
   {
     id: 4,
-    title: 'Session Delta',
-    description: 'Build resilient, high-performance teams in the digital era.',
-    synopsis: 'Discover proven frameworks for building cohesive teams that thrive in remote, hybrid, and fast-paced environments.',
-    image: null,
+    title: 'The Napkin That Shipped',
+    description: 'How A Raw Idea Became A Real Business',
+    synopsis: 'Every business started as something someone thought was probably stupid',
+    image: card4Image,
   },
   {
     id: 5,
-    title: 'Session Epsilon',
-    description: 'Navigate emerging technology trends shaping the future.',
-    synopsis: 'An immersive exploration of AI, blockchain, and next-gen tech reshaping industries and creating new opportunities.',
-    image: null,
+    title: 'The Unfair Advantage',
+    description: 'How They Won Deals That Were Not Supposed To Be Theirs',
+    synopsis: 'Winning is the accumulated result of decisions most people were afraid to make',
+    image: card5Image,
   },
 ];
 
